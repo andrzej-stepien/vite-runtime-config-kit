@@ -16,6 +16,12 @@
   ],
   "license": "MIT",
   "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrzej-stepien/vite-runtime-config-kit.git"
+  },
+  "homepage": "https://github.com/andrzej-stepien/vite-runtime-config-kit#readme",
+  "bugs": "https://github.com/andrzej-stepien/vite-runtime-config-kit/issues",
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.cjs",
@@ -43,6 +49,7 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit"
   },
+  "dependencies": {},
   "peerDependencies": {
     "react": ">=18"
   },
